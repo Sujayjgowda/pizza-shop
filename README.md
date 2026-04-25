@@ -1,5 +1,7 @@
 # Pizza. — Handcrafted Artisan Pizzas 🍕
 
+**[🔴 View Live Demo: https://pizza-shop-m5s8.onrender.com](https://pizza-shop-m5s8.onrender.com)**
+
 A modern, responsive, and interactive landing page for an artisan pizza shop. This project features a stunning UI, smooth animations, and a fully functional frontend e-commerce cart and checkout flow built entirely with Vanilla HTML, CSS, and JavaScript.
 
 ## ✨ Features
