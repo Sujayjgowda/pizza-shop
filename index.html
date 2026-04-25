@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Pizza. — Handcrafted artisan pizzas made with love. Fresh ingredients, authentic recipes, unforgettable taste.">
+  <title>Pizza. — Handcrafted Artisan Pizzas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">Pizza<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#chef">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#menu" class="nav-cta">Order Online</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Open cart with 0 items">
+        <span class="cart-icon" aria-hidden="true">🛒</span>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🔥</span> #1 Pizza in Town
+      </div>
+      <h1>Your <span class="highlight">Delicious</span> Pizza Starts Here!</h1>
+      <p>Experience the perfect blend of crispy crust, rich sauce, and premium toppings — crafted fresh daily by our
+        master chef with 25+ years of passion.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn-primary">View Our Menu →</a>
+        <a href="#chef" class="btn-secondary">Meet the Chef</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <h3 data-target="200" data-suffix="+">0+</h3>
+          <p>Pizza Varieties</p>
+        </div>
+        <div class="stat">
+          <h3 data-target="50" data-suffix="K+">0K+</h3>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat">
+          <h3 data-target="15" data-suffix="+">0+</h3>
+          <p>Awards Won</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <img src="images/hero-pizza.png" alt="Delicious Margherita Pizza" class="hero-pizza-img">
+      <span class="floating-ingredient ing-1">🍅</span>
+      <span class="floating-ingredient ing-2">🧀</span>
+      <span class="floating-ingredient ing-3">🌿</span>
+      <span class="floating-ingredient ing-4">🫒</span>
+      <span class="floating-ingredient ing-5">🌶️</span>
+      <span class="floating-ingredient ing-6">🧄</span>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu" id="menu">
+    <div class="section-header reveal">
+      <div class="section-badge"><span>🍕</span> Our Specials</div>
+      <h2 class="section-title">Choose Your <span class="highlight">Favorite</span> Pizza</h2>
+      <p class="section-subtitle">Handcrafted with the finest ingredients, each pizza is a masterpiece of flavor and
+        tradition.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="pizza-card reveal">
+        <img src="images/vegetable-pizza.png" alt="Vegetable Pizza">
+        <h3>Vegetable Pizza</h3>
+        <p class="pizza-desc">Fresh bell peppers, olives, onions, mushrooms & tomatoes on a golden crust with
+          mozzarella.</p>
+        <div class="pizza-meta">
+          <span class="pizza-price">$13.99</span>
+          <button class="btn-buy" id="buy-veg" data-id="vegetable" data-name="Vegetable Pizza" data-price="13.99"
+            data-image="images/vegetable-pizza.png"
+            data-description="Fresh bell peppers, olives, onions, mushrooms & tomatoes on a golden crust with mozzarella.">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      <div class="pizza-card reveal">
+        <img src="images/mushroom-pizza.png" alt="Mushroom Pizza">
+        <h3>Mushroom Pizza</h3>
+        <p class="pizza-desc">Wild sautéed mushrooms with herbs, garlic butter, mozzarella & parmesan on crispy base.
+        </p>
+        <div class="pizza-meta">
+          <span class="pizza-price">$15.99</span>
+          <button class="btn-buy" id="buy-mushroom" data-id="mushroom" data-name="Mushroom Pizza" data-price="15.99"
+            data-image="images/mushroom-pizza.png"
+            data-description="Wild sauteed mushrooms with herbs, garlic butter, mozzarella & parmesan on crispy base.">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      <div class="pizza-card reveal">
+        <img src="images/mixveg-pizza.png" alt="Mix Veg Pizza">
+        <h3>Mix Veg Pizza</h3>
+        <p class="pizza-desc">Corn, capsicum, onions, olives & jalapeños loaded with cheese on our signature dough.</p>
+        <div class="pizza-meta">
+          <span class="pizza-price">$13.99</span>
+          <button class="btn-buy" id="buy-mixveg" data-id="mixveg" data-name="Mix Veg Pizza" data-price="13.99"
+            data-image="images/mixveg-pizza.png"
+            data-description="Corn, capsicum, onions, olives & jalapenos loaded with cheese on our signature dough.">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="menu-footer reveal">
+      <a href="#menu" class="btn-primary" style="margin-top: 20px;">View Full Menu →</a>
+    </div>
+  </section>
+
+  <!-- ===== CHEF SECTION ===== -->
+  <section class="chef" id="chef">
+    <div class="chef-image-wrapper reveal">
+      <img src="images/chef.png" alt="Chef Salvatore Romano">
+      <div class="exp-badge">
+        <h4>25+</h4>
+        <p>Years of Experience</p>
+      </div>
+    </div>
+    <div class="chef-content reveal">
+      <div class="section-badge"><span>👨‍🍳</span> Our Chef</div>
+      <h2 class="section-title">Meet the <span class="highlight">Maestro</span> Behind the Magic!</h2>
+      <p class="section-subtitle">Chef Salvatore Romano brings authentic Italian flavors to every pizza, using recipes
+        passed down through generations of his Neapolitan family.</p>
+      <div class="chef-features">
+        <div class="chef-feature">
+          <div class="icon">🏆</div>
+          <div>
+            <h4>Award-Winning Recipes</h4>
+            <p>Recognized by the International Pizza Championship for excellence in Neapolitan-style pizza making.</p>
+          </div>
+        </div>
+        <div class="chef-feature">
+          <div class="icon">🌿</div>
+          <div>
+            <h4>Farm-Fresh Ingredients</h4>
+            <p>Every ingredient is sourced from local organic farms, ensuring the freshest and most flavorful pizzas.
+            </p>
+          </div>
+        </div>
+        <div class="chef-feature">
+          <div class="icon">🔥</div>
+          <div>
+            <h4>Wood-Fired Perfection</h4>
+            <p>Our custom-built wood-fired oven reaches 900°F, creating the perfect char and smoky flavor in 90 seconds.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header reveal">
+      <div class="section-badge"><span>⭐</span> Testimonials</div>
+      <h2 class="section-title">What Our Customers <span class="highlight">Are Saying!</span></h2>
+      <p class="section-subtitle">Don't just take our word for it — hear from pizza lovers who keep coming back for
+        more.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <span class="quote-icon">❝</span>
+        <p>"The best pizza I've ever had! The crust is perfectly crispy, and the toppings are incredibly fresh. This
+          place is a hidden gem!"</p>
+        <div class="testimonial-author">
+          <div class="avatar">S</div>
+          <div>
+            <h4>Sarah Mitchell</h4>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <span class="quote-icon">❝</span>
+        <p>"Chef Salvatore's mushroom pizza is absolutely divine. The combination of wild mushrooms and truffle oil is
+          out of this world!"</p>
+        <div class="testimonial-author">
+          <div class="avatar">J</div>
+          <div>
+            <h4>James Anderson</h4>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <span class="quote-icon">❝</span>
+        <p>"We order from Pizza. every weekend. The quality is consistently amazing, and the delivery is always super
+          fast. Highly recommend!"</p>
+        <div class="testimonial-author">
+          <div class="avatar">E</div>
+          <div>
+            <h4>Emily Rodriguez</h4>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">Pizza<span>.</span></a>
+        <p>Handcrafted artisan pizzas made with love, passion, and the finest ingredients since 1998.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👤</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">🎬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#chef">About Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul>
+          <li><a href="#">📍 123 Pizza Street, NYC</a></li>
+          <li><a href="tel:+1234567890">📞 +1 (234) 567-890</a></li>
+          <li><a href="mailto:hello@pizza.com">✉️ hello@pizza.com</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Opening Hours</h4>
+        <ul>
+          <li><a href="#">Mon–Fri: 11am – 11pm</a></li>
+          <li><a href="#">Saturday: 10am – 12am</a></li>
+          <li><a href="#">Sunday: 12pm – 10pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Pizza. All rights reserved. Made with ❤️ and 🍕</p>
+    </div>
+  </footer>
+
+  <!-- ===== ORDERING FLOW ===== -->
+  <div class="app-overlay" id="appOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <p class="sr-only" id="cartAnnouncement" aria-live="polite"></p>
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-eyebrow">Order Online</p>
+        <h2 id="drawerTitle">Build your pizza night</h2>
+      </div>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Close order drawer">×</button>
+    </div>
+
+    <div class="drawer-steps" aria-label="Checkout progress">
+      <span class="drawer-step is-active" data-step-label="cart">Cart</span>
+      <span class="drawer-step" data-step-label="checkout">Checkout</span>
+      <span class="drawer-step" data-step-label="payment">Payment</span>
+      <span class="drawer-step" data-step-label="success">Done</span>
+    </div>
+
+    <div class="drawer-body">
+      <section class="drawer-panel is-active" data-step="cart">
+        <div class="empty-state" id="cartEmptyState">
+          <span class="empty-state-icon" aria-hidden="true">🍕</span>
+          <h3>Your cart is empty</h3>
+          <p>Add a pizza from the menu to start your order.</p>
+        </div>
+
+        <div id="cartContent" hidden>
+          <div class="cart-items" id="cartItems"></div>
+
+          <div class="summary-card">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="cartSubtotal">$0.00</strong>
+            </div>
+            <div class="summary-row">
+              <span>Delivery</span>
+              <strong id="cartDelivery">$0.00</strong>
+            </div>
+            <div class="summary-row">
+              <span>Estimated tax</span>
+              <strong id="cartTax">$0.00</strong>
+            </div>
+            <div class="summary-row total">
+              <span>Total</span>
+              <strong id="cartTotal">$0.00</strong>
+            </div>
+            <p class="summary-note" id="deliveryMessage">Delivery is free on orders above $35.</p>
+          </div>
+        </div>
+
+        <div class="drawer-actions">
+          <button class="btn-secondary btn-drawer" id="continueShopping" type="button">Keep Browsing</button>
+          <button class="btn-primary btn-drawer" id="goToCheckout" type="button">Checkout</button>
+        </div>
+      </section>
+
+      <section class="drawer-panel" data-step="checkout" hidden>
+        <form class="flow-form" id="checkoutForm">
+          <div class="field-row">
+            <label class="field">
+              <span>Full name</span>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span>Phone</span>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </label>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span>Email</span>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </label>
+            <div class="field">
+              <span>Fulfillment</span>
+              <div class="service-toggle">
+                <label class="option-chip">
+                  <input name="serviceType" type="radio" value="delivery" checked>
+                  <span>Delivery</span>
+                </label>
+                <label class="option-chip">
+                  <input name="serviceType" type="radio" value="pickup">
+                  <span>Pickup</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="delivery-fields" id="deliveryFields">
+            <div class="field-row">
+              <label class="field">
+                <span>Street address</span>
+                <input id="address" name="address" type="text" autocomplete="street-address" required>
+              </label>
+              <label class="field">
+                <span>City</span>
+                <input id="city" name="city" type="text" autocomplete="address-level2" required>
+              </label>
+            </div>
+          </div>
+
+          <label class="field">
+            <span>Order notes</span>
+            <textarea id="notes" name="notes" placeholder="Extra napkins, no onions, ring the bell once..."></textarea>
+          </label>
+
+          <p class="checkout-note">Pickup removes the delivery fee. Orders above $35 get free delivery.</p>
+
+          <div class="drawer-actions">
+            <button class="btn-secondary btn-drawer" id="backToCart" type="button">Back to Cart</button>
+            <button class="btn-primary btn-drawer" type="submit">Continue to Payment</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="drawer-panel" data-step="payment" hidden>
+        <div class="payment-topline">
+          <p class="drawer-eyebrow">Almost there</p>
+          <h3>Review and pay</h3>
+          <p>Payment here is a frontend demo. Do not enter a real card number.</p>
+        </div>
+
+        <div class="review-card" id="paymentOrderSummary"></div>
+
+        <form class="flow-form" id="paymentForm">
+          <div class="field">
+            <span>Payment method</span>
+            <div class="payment-methods">
+              <label class="payment-option">
+                <input name="paymentMethod" type="radio" value="card" checked>
+                <span>Card Demo</span>
+              </label>
+              <label class="payment-option">
+                <input name="paymentMethod" type="radio" value="cash">
+                <span>Pay on Delivery</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="card-fields" id="cardFields">
+            <div class="field-row">
+              <label class="field">
+                <span>Name on card</span>
+                <input id="cardName" name="cardName" type="text" autocomplete="cc-name">
+              </label>
+              <label class="field">
+                <span>Card number</span>
+                <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number"
+                  placeholder="4242 4242 4242 4242">
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label class="field">
+                <span>Expiry</span>
+                <input id="cardExpiry" name="cardExpiry" type="text" inputmode="numeric" autocomplete="cc-exp"
+                  placeholder="MM/YY">
+              </label>
+              <label class="field">
+                <span>CVV</span>
+                <input id="cardCvv" name="cardCvv" type="password" inputmode="numeric" autocomplete="cc-csc"
+                  placeholder="123">
+              </label>
+            </div>
+          </div>
+
+          <p class="payment-note">For production, connect a payment processor and collect card data only through their
+            secure hosted fields or checkout page.</p>
+
+          <div class="drawer-actions">
+            <button class="btn-secondary btn-drawer" id="backToCheckout" type="button">Back</button>
+            <button class="btn-primary btn-drawer" id="placeOrderBtn" type="submit">Place Demo Order</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="drawer-panel" data-step="success" hidden>
+        <div class="success-card">
+          <span class="success-icon" aria-hidden="true">✓</span>
+          <p class="drawer-eyebrow">Order Confirmed</p>
+          <h3>Pizza night is locked in.</h3>
+          <p id="successMessage">Your demo order is on the way.</p>
+          <div class="success-meta" id="successSummary"></div>
+          <button class="btn-primary btn-drawer" id="closeSuccess" type="button">Done</button>
+        </div>
+      </section>
+    </div>
+  </aside>
+
+  <script src="script.js?v=20260425b"></script>
+</body>
+
+</html>
